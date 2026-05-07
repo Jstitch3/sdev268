@@ -1,0 +1,17 @@
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\config\Database.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\dao\EmployeeDAO.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\dao\LoginDAO.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\Main.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\model\Employee.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\model\PayrollRecord.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\model\Salary.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\model\TimeEntry.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\model\User.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\security\SecurityUtil.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\service\PayrollService.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\service\ReportService.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\service\ValidationService.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\ui\AdminDashboard.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\ui\EmployeeDashboard.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\ui\EmployeeManagementFrame.java
+C:\Users\Jstitch\Desktop\Ivy\SDEV 268\FinalProject\src\main\java\com\abc\payroll\ui\LoginFrame.java
